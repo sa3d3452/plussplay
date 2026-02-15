@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalPass - Solutions de Micro-paiement Sécurisées</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #2563eb; --secondary: #1e293b; --accent: #f59e0b; --bg: #f8fafc; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg); color: var(--secondary); margin: 0; line-height: 1.6; }
+        
+        /* Navigation */
+        nav { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); sticky; top: 0; z-index: 1000; }
+        .logo { font-weight: 600; font-size: 1.5rem; color: var(--primary); }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: var(--secondary); font-size: 0.9rem; }
+
+        /* Hero Section */
+        .hero { padding: 80px 5%; text-align: center; background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); color: white; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+
+        /* Payment Section */
+        .container { max-width: 900px; margin: -50px auto 50px; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .service-card { border: 1px solid #e2e8f0; padding: 20px; border-radius: 10px; margin-bottom: 30px; border-left: 5px solid var(--accent); }
+        
+        /* Optelo Placeholder */
+        #optelo-widget-area { background: #f1f5f9; border: 2px dashed #cbd5e1; min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 10px; margin: 20px 0; }
+        .badge-secure { color: #10b981; font-size: 0.8rem; display: flex; align-items: center; gap: 5px; margin-bottom: 10px; }
+
+        /* Footer & Legal */
+        footer { background: var(--secondary); color: #94a3b8; padding: 40px 5%; font-size: 0.8rem; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-bottom: 30px; }
+        .legal-box { border-top: 1px solid #334155; padding-top: 20px; }
+        h4 { color: white; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">DigitalPass.fr</div>
+    <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#contact">Support</a>
+        <a href="#legal">Mentions Légales</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Accédez à votre contenu Premium</h1>
+    <p>Paiement sécurisé par votre facture opérateur (Audiotel/SMS)</p>
+</section>
+
+<div class="container">
+    <div class="service-card">
+        <h3>Pack: Code d'accès 24H</h3>
+        <p>Obtenez un code unique pour débloquer l'accès complet à notre base de données éducative.</p>
+        <div style="font-weight: bold; color: var(--primary);">Prix : 1.99€ / appel</div>
+    </div>
+
+    <div class="badge-secure">
+        <span>🔒 Paiement Sécurisé par Optelo</span>
+    </div>
+
+    <div id="optelo-widget-area">
+        <p>L'interface de paiement s'affichera ici</p>
+        <small>(Intégrez votre script Optelo ici après validation)</small>
+    </div>
+
+    <div id="contact" style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px;">
+        <h3>Besoin d'aide ?</h3>
+        <p>Email Support : <strong>support@votre-domaine.com</strong></p>
+        <p>Délai de réponse : Moins de 24h</p>
+    </div>
+</div>
+
+<footer id="legal">
+    <div class="footer-grid">
+        <div>
+            <h4>À propos</h4>
+            <p>DigitalPass est un fournisseur de contenus numériques spécialisé dans l'éducation et la technologie.</p>
+        </div>
+        <div>
+            <h4>Partenaire de Paiement</h4>
+            <p>Nous utilisons la technologie Optelo agréée par l'ARCEP pour garantir des transactions sûres.</p>
+        </div>
+    </div>
+
+    <div class="legal-box">
+        <h4>Mentions Légales & CGV</h4>
+        <p>Ce service est édité par [Nom de votre entreprise/Nom propre]. En utilisant ce service, vous acceptez que le montant soit débité de votre facture mobile ou internet. Aucun remboursement n'est possible après la livraison du code d'accès conformément à l'article L121-21-8 du Code de la consommation.</p>
+        <p>&copy; 2026 DigitalPass. Tous droits réservés.</p>
+    </div>
+</footer>
+
+</body>
+</html>
